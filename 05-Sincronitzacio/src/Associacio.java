@@ -26,6 +26,16 @@ public class Associacio {
     }
 
      public void mostraBalancComptes() {
-        System.out.printf("Saldo: ");
+        System.out.printf("Saldo: %.2f%n", socis[0].getCompte().getSaldo());
+
     }
+
+
+    public static void main(String[] args) {
+        Associacio associacio = new Associacio();
+        associacio.iniciaCompteTempsSocis();
+        associacio.esperaPeriodeSocis();
+        associacio.mostraBalancComptes();
+    }
+
 }

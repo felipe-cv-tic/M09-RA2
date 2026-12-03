@@ -1,6 +1,7 @@
 public class Compte {
     private float saldo;
-    private static Compte instancia;
+    private static volatile Compte instancia;
+    
     private Compte() {
         saldo = 0f;
     }
